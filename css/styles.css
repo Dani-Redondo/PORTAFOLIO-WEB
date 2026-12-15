@@ -1,0 +1,274 @@
+/* 1. VARIABLES GLOBALES */
+
+:root {
+    --color-bg: #080808;
+    --color-surface: #141414;
+    --color-primary: #FF003C;
+    --color-primary-light: #FF4D6D;
+    --color-primary-dark: #990024;
+    --color-text: #F5F5F5;
+    --color-muted: #A1A1AA;
+    --color-border: #292929;
+
+    --font-main: "Segoe UI", Arial, sans-serif;
+    --border-radius: 8px;
+    --transition: 0.3s ease;
+    --shadow-neon: 0 0 20px rgba(255, 0, 60, 0.35);
+}
+
+/* 2. RESET CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 3. ESTILOS GENERALES */
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    line-height: 1.6;
+}
+
+p {
+    color: var(--color-muted);
+    margin-bottom: 16px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: var(--color-primary-light);
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:hover {
+    color: var(--color-text);
+}
+
+header {
+    background-color: var(--color-surface);
+    padding: 20px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+nav a {
+    color: var(--color-text);
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+nav a:hover {
+    color: var(--color-primary-light);
+    text-shadow: var(--shadow-neon);
+}
+
+nav li {
+    margin: 8px 0;
+}
+
+/* 5. SECCIONES Y TÍTULOS */
+
+section {
+    padding: 60px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: var(--color-primary-light);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--color-primary-light);
+    margin-bottom: 24px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: var(--color-text);
+    margin-bottom: 12px;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+/* 6. PRESENTACIÓN PRINCIPAL */
+
+#inicio {
+    padding-top: 80px;
+    padding-bottom: 80px;
+
+    background: radial-gradient(
+        ellipse at right,
+        rgba(255, 0, 60, 0.15),
+        transparent 65%
+    );
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+#inicio a:hover {
+    background-color: var(--color-primary-dark);
+    color: var(--color-text);
+    box-shadow: var(--shadow-neon);
+    transform: translateY(-3px);
+}
+
+/* 7. TARJETAS DE PROYECTOS */
+
+article {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    margin-bottom: 20px;
+    transition: var(--transition);
+}
+
+article:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-neon);
+    transform: translateY(-3px);
+}/* 8. FORMULARIO DE CONTACTO */
+
+form {
+    background-color: var(--color-surface);
+    padding: 24px;
+    border-radius: var(--border-radius);
+}
+
+fieldset {
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    min-width: 0;
+}
+
+legend {
+    color: var(--color-primary-light);
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-text);
+}
+
+input,
+textarea {
+    display: block;
+    width: 100%;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    font-size: 1rem;
+
+    border: 1px solid #666666;
+    border-radius: var(--border-radius);
+
+    padding: 12px;
+    margin-bottom: 20px;
+
+    transition: var(--transition);
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--color-primary-light);
+    border-color: var(--color-primary-light);
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* 9. BOTONES */
+
+button,
+input[type="submit"] {
+    background-color: var(--color-primary);
+    color: var(--color-bg);
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    padding: 12px 24px;
+    border: none;
+    border-radius: var(--border-radius);
+
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: var(--color-primary-dark);
+    color: var(--color-text);
+    box-shadow: var(--shadow-neon);
+    transform: translateY(-3px);
+}
+
+/* 10. PIE DE PÁGINA */
+
+footer {
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: 24px;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+/* 11. ACCESIBILIDAD */
+
+a:focus-visible,
+button:focus-visible,
+input[type="submit"]:focus-visible {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
